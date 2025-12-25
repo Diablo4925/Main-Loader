@@ -131,7 +131,7 @@ Subtitle.Size = UDim2.new(1, 0, 0, 20)
 Subtitle.Position = UDim2.new(0, 0, 0, 70)
 Subtitle.BackgroundTransparency = 1
 Subtitle.Font = Enum.Font.GothamMedium
-Subtitle.Text = "SUPREME DESIGNER • 2025"
+Subtitle.Text = "MAPPEE MAIN LOADER • 2025"
 Subtitle.TextColor3 = Color3.fromRGB(150, 180, 160)
 Subtitle.TextSize = 11
 Subtitle.ZIndex = 6
@@ -314,4 +314,4 @@ TweenService:Create(MainFrame, TweenInfo.new(2, Config.Easing.Elastic, Enum.Easi
     Position = UDim2.new(0.5, -180, 0.5, -120),
     Rotation = 0
 }):Play()
-notify("Merry Christmas", "Supreme Designer UI Initialized.")
+notify("Merry Christmas", "ไอ่เด็กเล่นโปร")
